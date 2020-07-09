@@ -1,3 +1,5 @@
+# Features
+
 ## Dashboard + Portfolio
 
 _Quick display of most pertinent information for the user_
@@ -60,22 +62,48 @@ Watchlist
 
 ***
 
+## Asset/Stock Detail
 
-* **Asset/Stock Detail**
+* Search Bar(Left)
+* Navigation Bar(Right)
+* Graph of the Stock Activity By Day, Week, Month, Year(s)
+* The Ability to buy or Sell More of that Stock(Sticky Sidebar)
+* Insight into the background of the business(About Section)
+* Articles of the company in the news(News Section)
+* Stock Rating Section(Analyst Ratings)
+* Earnings By Quarter (Graph)
+* History of the Stock Since Purchased
+* Related Stocks Bought In Conjunction With The Stock Being Viewed (Bottom of Page)
 
-The Asset Detail page will display...
+***
 
-* **Watchlist**
 
-The Watchlist Page will display...
+## Watchlist
 
-* **Asset/Stock Search**
+* Name(User Generated) of The List
+* A table of stocks being watched by the user
+* Columns-Name, Symbol, Price, Today, Market Cap
+* The ability to delete a stock(button(x) to the right of the stock
+* Sidebar of Stocks Currently Owned By User
+* List display below the stocks currently owned by user
 
-The Stock Search feature will ....
+
+***
+
+
+## Asset/Stock Search
+
+* Search bar at the top of page
+* Dropdown opens up with potential stock choices as user searches for the stock that they want to look at
+
+
+***
+
 
 * **Login Page**
 
 The Login Page is the first page that is displayed as the user enters the Robinhood website...
+
 
 * **Heroku Hosted Website**
 
