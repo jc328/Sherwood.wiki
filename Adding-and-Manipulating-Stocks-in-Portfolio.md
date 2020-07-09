@@ -22,6 +22,6 @@ Process Flow
       * Edit button appears
   * Error, Rejects: no sufficient stocks
 
-
-
 ### Delete
+* If stock quantity decreases to 0
+  * It should delete the stock from dashboard
