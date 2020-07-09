@@ -16,8 +16,36 @@ A users Account page displays the users first and last name and contains these s
 * Documents
     * Generated monthly account statements
 * Free Stocks
-    * 
+    * list of free stock offers
 * Settings
+    * Account
+        * Password
+        * Address
+        * Phone Number
+        * Pattern Day Trade Protection (on or off toggle)
+        * Account Number
+        * Deactivate Account
+    * Investment Profile
+        * Personal Details
+            * Employment
+            * Marital Status
+            * Dependents 
+            * Assets
+        * Assets
+            * Liquid
+            * Net Worth
+            * Yearly Income
+            * Investment
+            * Goal
+            * Timeline
+            * Experience
+            * Risk Tolerance 
+            * Liquidity
+        * Investing
+            * Dividend Reinvestment
+        * Security
+            * Two-Factor Authentication
+        * Preferences
+            * App Appearance
+ 
 
-
-The tab
