@@ -25,7 +25,7 @@ The [Login Page](https://github.com/jc328/TeamProject/wiki/User-login-and-Sign-U
 * Links to related stocks that other users have purchased
 
 ### 5. Dashboard + Portfolio
-* Should contain a search bar at the top of the page
+* Should contain a [search bar](https://github.com/jc328/TeamProject/wiki/Stock-Manipulation-in-Portfolio-and-Watchlist) at the top of the page
 * Should be viewable only by logged in users
 * Should display the users watchlist, owned stocks, and total portfolio value
 * An interactive graphical depiction of users portfolio value should be displayed
