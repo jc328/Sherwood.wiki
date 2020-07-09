@@ -18,3 +18,9 @@ The Login Page is the first page that is displayed as the user enters the Robinh
 
 * We will incoroporate our knowledge of Sequelize for the database.
 
+### 4. Asset/Stock Detail
+* Interactive line graph that shows real-time and historical price data
+* Trade the current stock through a sidebar on the right
+* Displays general company information, relevant current news, and analyst ratings
+* Links to related stocks that other users have purchased
+
