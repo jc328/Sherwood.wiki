@@ -37,6 +37,9 @@ The [Login Page](https://github.com/jc328/TeamProject/wiki/User-login-and-Sign-U
 * Account should be seeded with random stock data, watch list info, account values, and news
 
 
+***
+## Robinhood
+[Website Flow](https://github.com/jc328/TeamProject/wiki/Robinhood-Wiki)
 
 
 ***
