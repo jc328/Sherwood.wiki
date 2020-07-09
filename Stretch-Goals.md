@@ -4,4 +4,6 @@
 * Real Live News Feed
 * Real Top Movers
 * Add Biggest Losers
+* Referral Page, randomly generates a free stock
+
 
