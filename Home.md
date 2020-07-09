@@ -32,8 +32,8 @@ The [Login Page](https://github.com/jc328/TeamProject/wiki/User-login-and-Sign-U
 * Relevant news should be displayed at the bottom of the webpage
 
 ### 6. Asset Purchase, Sale, Watchlist
-* Users should be able to purchase and sell stocks
-* Should be able to add a stock to a watch list
+* Users should be able to [purchase and sell stocks](https://github.com/jc328/TeamProject/wiki/Stock-Manipulation-in-Portfolio-and-Watchlist)
+* Should be able to add a stock to a [watch list](https://github.com/jc328/TeamProject/wiki/Stock-Manipulation-in-Portfolio-and-Watchlist)
 * Account should be seeded with random stock data, watch list info, account values, and news
 
 
