@@ -1,50 +1,44 @@
-GET /stocks - Returns a list of all publicly traded stocks in the database
-GET /users - Returns a list of all users in the database
-
 ### Home
 
-**GET**
+***
 
-> /
+> GET / - Homepage of Website
 
-### Sign Up
+### Users
 
-**GET**
+***
 
-**POST**
+> GET /api/users -Returns all users in the User database
 
-> /signup
+> GET /api/users/:id - Returns a specific user in the User database
 
-### Login
+> POST /users/:id - Adds a new user to the User database
 
-**GET**
+### Stocks
 
-**POST**
+***
 
-> /login
+> GET /api/stocks - Returns all publicly traded stocks in the Stock database
 
-### Logout
+> GET /api/stocks/:id - Returns a specific stock in the Stock database
 
-**GET**
+> POST /stocks/add - Adds a new company to the Stock database
 
-**POST**
+### Watch-List
 
-> /logout
+***
 
-### Watchlist
+> GET /api/watch-list - Returns all custom watch lists in the Watch List database
 
-**GET**
+> GET /api/watch-list/:id - Returns a specific watch list from the Watch List Database
 
-**POST**
+> POST /watch-list/add - Adds a new watch list to the database
 
-> /list/:id
+References the Stocks and Users databases
 
-### Individual Company Stock
+### Session
 
-> /:id
+> POST /session - Login to Website
 
-### News
+> DELETE /session - Logout of Website
 
-> /:id/news
-
-### Search
