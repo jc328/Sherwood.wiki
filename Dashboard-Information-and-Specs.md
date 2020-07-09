@@ -6,7 +6,7 @@ Core Features
 * [Search Bar](https://github.com/jc328/TeamProject/wiki/Information-and-specs-on-the-search-element)
   * Should Search all Stock Indexes
   * Should be able to [Add or Sell Stocks](https://github.com/jc328/TeamProject/wiki/Adding-and-Manipulating-Stocks-in-Portfolio)
-    * 
+    * [CRUD Operations for owned Stocks](https://github.com/jc328/TeamProject/wiki/CRUD-Operations-for-Owned-Stocks)
   * Should be able to Add or Remove Stock to WatchList 
 * Free Stocks
   * Growth Program landing page (potential bonus item)
