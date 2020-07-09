@@ -1,0 +1,44 @@
+# Dashboard 
+Quick display of most pertinent information for the user
+
+### (navbar)
+Core Features
+* Search Bar
+* Free Stocks
+* Portfolio
+* Cash
+* Messages
+* Account
+
+### (Account Info, leftbox)
+Core Features
+* Total Account Value
+* How much it increased today
+* Account value Chart
+* Displayed over 1Day, 1Week, 1Month, 3Months, 1Year, and All
+
+### (Stock Information, right box, fixed)
+Core Features
+* Owned Stocks
+* > Name, Chart, Value, Value Change
+* Cryptocurrencies
+* > Name, Chart, Value, Value Change
+* Watchlist
+* > Name, Chart, Value, Value Change
+
+###  (News, left bottom box)
+Core Features
+Bubbled news items
+Sorted by Popularity
+
+### News 
+Relevant news for the users
+> Title, blurb, image (right)
+
+[Dashboard Photo](https://photos.app.goo.gl/TjmeC53QPA8Vkm1d7)
+
+
+
+
+
+
