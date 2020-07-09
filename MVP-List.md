@@ -2,7 +2,7 @@
 
 ***
 
-### Login Page, New User, Demo Login
+### 1. Login Page, New User, Demo Login
 
 The Login Page is the first page that is displayed as the user enters the Robinhood website...
 
@@ -10,11 +10,11 @@ The Login Page is the first page that is displayed as the user enters the Robinh
 * A User Can Sign Up for an account from the Login page
 * A User Can Login to their Account from the Login Page
 
-### Heroku Hosted Website
+### 2. Heroku Hosted Website
 
 * We will be utilizing Heroku to deploy this project.
 
-### Database - Sequelize
+### 3. Database - Sequelize
 
 * We will incoroporate our knowledge of Sequelize for the database.
 
