@@ -24,3 +24,14 @@ The Login Page is the first page that is displayed as the user enters the Robinh
 * Displays general company information, relevant current news, and analyst ratings
 * Links to related stocks that other users have purchased
 
+### 5. Dashboard + Portfolio
+* Should contain a search bar at the top of the page
+* Should be viewable only by logged in users
+* Should display the users watchlist, owned stocks, and total portfolio value
+* An interactive graphical depiction of users portfolio value should be displayed
+* Relevant news should be displayed at the bottom of the webpage
+
+### 6. Asset Purchase, Sale, Watchlist
+* Users should be able to purchase and sell stocks
+* Should be able to add a stock to a watch list
+* Account should be seeded with random stock data, watch list info, account values, and news
