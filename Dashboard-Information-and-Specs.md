@@ -12,7 +12,9 @@ Core Features
 * Cash
   * Cash Balance, Margin Balance, Interest Earned
 * Messages
+  * Account Messages Dropdown
 * Account
+  * Account Dropdown
 
 ### (Account Info, leftbox)
 Core Features
