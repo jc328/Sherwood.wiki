@@ -1,4 +1,3 @@
-# Dashboard 
 Quick display of most pertinent information for the user
 
 ### (navbar)
