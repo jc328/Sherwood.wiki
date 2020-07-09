@@ -6,3 +6,6 @@ https://newsapi.org/
 
 ## Google Charts - Line chart
 https://developers.google.com/chart/interactive/docs/gallery/linechart
+
+## IEX API, for stock info
+https://iexcloud.io/
