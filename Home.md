@@ -20,7 +20,7 @@ The [Login Page](https://github.com/jc328/TeamProject/wiki/User-login-and-Sign-U
 
 ### 4. Asset/Stock Detail
 * Interactive line graph that shows real-time and historical price data
-* Trade the current stock through a sidebar on the right
+* [Trade the current stock](https://github.com/jc328/TeamProject/wiki/Stock-Manipulation-in-Portfolio-and-Watchlist) through a sidebar on the right
 * Displays general company information, relevant current news, and analyst ratings
 * Links to related stocks that other users have purchased
 
