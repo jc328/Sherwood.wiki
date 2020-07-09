@@ -10,6 +10,7 @@ Core Features
 * Portfolio
   * Refresh dashboard, or redirects to dashboard 
 * Cash
+  * Cash Balance, Margin Balance, Interest Earned
 * Messages
 * Account
 
