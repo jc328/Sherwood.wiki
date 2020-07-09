@@ -3,9 +3,12 @@ Quick display of most pertinent information for the user
 
 ### (navbar)
 Core Features
-* Search Bar
+* Search Bar 
+  * Searches all Stock Indexes
 * Free Stocks
+  * Growth Program landing page (potential bonus item)
 * Portfolio
+  * Refresh dashboard, or redirects to dashboard 
 * Cash
 * Messages
 * Account
