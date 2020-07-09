@@ -3,7 +3,7 @@ Quick display of most pertinent information for the user
 
 ### (navbar)
 Core Features
-* Search Bar 
+* [Search Bar](https://github.com/jc328/TeamProject/wiki/Information-and-specs-on-the-search-element)
   * Searches all Stock Indexes
 * Free Stocks
   * Growth Program landing page (potential bonus item)
