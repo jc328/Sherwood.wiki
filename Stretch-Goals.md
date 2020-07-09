@@ -5,6 +5,7 @@
 * Real Top Movers
 * Add Biggest Losers
 * Referral Page, randomly generates a free stock
+* Add expand button, provides trend lines, and expanded stock views
 
 ### Stock Details Page
 Real-time line graph displaying the current price and historical price for the current stock
