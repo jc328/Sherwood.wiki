@@ -1,4 +1,4 @@
-### TemporaryName, a Robinhood clone, brings investing from Wall St. to your everyday consumer, where everyone is able to buy and sell stock in publicly traded companies.
+### Sherwood Wealth Services (SWS), a Robinhood clone, brings investing from Wall St. to your everyday consumer, where everyone is able to buy and sell stock in publicly traded companies.
 
 ***
 
