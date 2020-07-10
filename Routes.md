@@ -25,7 +25,15 @@
 
 > GET /stocks/:id - Returns a specific stock consumer looked for in the Search bar
 
-> POST /stocks/add - Adds a new company to the Stock database *** Users shouldn't be able to add companies
+* User will purchase/sell shares of stock in the sidebar of this page
+
+> POST /stocks/:id/purchase
+
+> POST /stocks/:id/sell
+
+* Need a post and edit route for purchasing/selling stock in the sidebar. A GET isn't needed due to this all happening in the sidebar of the '/stocks/' page
+
+> POST /api/stocks/add - Adds a new company to the Stock database 
 
 > GET /stocks/:id/news - Returns the most recent news for the currently chosen company
 
@@ -35,11 +43,15 @@
 
 > GET '/:id/watch-list' - Returns all created watch lists in the Watch List database for user
 
+> GET '/api/users/:id/watch-list' - Returns all created watch lists in the Watch List database for a specific user
+
 > GET '/watch-list/:id' - Returns user their specific watch list by ID
 
 > GET '/watch-list/form/new-watch-list' - Adds a new watch list to the database
 
 > POST '/watch-list/form/:id/add' - Adds a new stock to the watch list
+
+* New form page isn't needed since adding a stock to your watchlist is all handled in the sidebar of '/stocks' route or '/' route
 
 > POST '/watch-list/form/:id/remove' - Removes a stock to the watch list
 
@@ -57,5 +69,11 @@ _References the Stocks and Users databases_
 
 > POST /logout - Should redirect user back to the Login page (res.redirect('/login');
 
+
+### Transactions
+
+> POST '/transaction' - Posts all purchase/sell transactions to the database
+
+> POST '/transaction/user/:id' - Posts purchased/sold shares by a user to the database
 
 
