@@ -1,3 +1,5 @@
+![Database Model](https://u.cubeupload.com/aaronkyle/ScreenShot20200710at.png)
+
 > ### users
 
 column name | data type | details
