@@ -38,7 +38,7 @@ The [Login Page](https://github.com/jc328/TeamProject/wiki/User-login-and-Sign-U
 
 
 ***
-## Robinhood [Website Flow](https://github.com/jc328/TeamProject/wiki/Robinhood-Wiki)
+## Robinhood [Website Wireframe](https://github.com/jc328/TeamProject/wiki/Robinhood-Wireframe)
 
 
 ***
