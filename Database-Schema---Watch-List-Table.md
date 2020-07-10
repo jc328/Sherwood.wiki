@@ -1,0 +1,13 @@
+## Watch List
+
+| Column Name                | Data Type | Details                                 |
+|----------------------------|-----------|-----------------------------------------|
+| List Name                  | String    | Unique, Not Null, References User Table |
+| Stock                      | String    | Unique, Not Null                        |
+| Symbol                     | String    | Unique, Not Null                        |
+| Current Price              | Integer   | Not Null                                |
+| Growth/Decline Since Added | Integer   | Not Null                                |
+| Market Cap                 | Integer   | Not Null                                |
+
+
+
