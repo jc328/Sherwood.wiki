@@ -14,7 +14,7 @@
 ## Login Page
 ![Robinhood Login Screen](https://u.cubeupload.com/aaronkyle/loginScreen.png)
 ## Buy Stock
-![Buy Stock](![Screen Shot 2020-07-10 at 2 11 47 PM](https://user-images.githubusercontent.com/19940754/87203566-c057ba80-c2b7-11ea-96a3-5036ef74d271.png))
+![Buy Stock](![Screen Shot 2020-07-10 at 2 11 47 PM](https://user-images.githubusercontent.com/19940754/87203566-c057ba80-c2b7-11ea-96a3-5036ef74d271.png)
 ## Sell Stock
 ![Sell Stock](https://user-images.githubusercontent.com/19940754/87203566-c057ba80-c2b7-11ea-96a3-5036ef74d271.png)
 
