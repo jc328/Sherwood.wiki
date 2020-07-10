@@ -12,7 +12,7 @@
 
 > GET '/users/:id' - Renders the account profile of the logged in user
 
-> POST '/users/:id' - Adds a new user to the User database
+> POST '/users' - Adds a new user to the User database
 
 > GET '/users/signup' - Renders the Sign Up Form for New Users
 
@@ -41,19 +41,19 @@
 
 ***
 
-> GET '/:id/watch-list' - Returns all created watch lists in the Watch List database for user
+> GET 'users/:id/watch-list' - Returns all created watch lists in the Watch List database for user
 
 > GET '/api/users/:id/watch-list' - Returns all created watch lists in the Watch List database for a specific user
 
 > GET '/watch-list/:id' - Returns user their specific watch list by ID
 
-> GET '/watch-list/form/new-watch-list' - Adds a new watch list to the database
+> GET '/watch-list/new-watch-list' - Adds a new watch list to the database
 
-> POST '/watch-list/form/:id/add' - Adds a new stock to the watch list
+> POST '/watch-list/:id/add' - Adds a new stock to the watch list
 
 * New form page isn't needed since adding a stock to your watchlist is all handled in the sidebar of '/stocks' route or '/' route
 
-> POST '/watch-list/form/:id/remove' - Removes a stock to the watch list
+> DELETE '/watch-list/:id/remove' - Removes a stock to the watch list
 
 _References the Stocks and Users databases_
 
@@ -70,10 +70,5 @@ _References the Stocks and Users databases_
 > POST '/logout' - Should redirect user back to the Login page (res.redirect('/login');
 
 
-### Transactions
-
-> POST '/transaction' - Posts all purchase/sell transactions to the database
-
-> POST '/transaction/user/:id' - Posts purchased/sold shares by a user to the database
 
 
