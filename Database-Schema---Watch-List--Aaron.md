@@ -8,6 +8,8 @@
 | Current Price              | Integer   | Not Null                                |
 | Growth/Decline Since Added | Integer   | Not Null                                |
 | Market Cap                 | Integer   | Not Null                                |
+| Created At                 | Datetime  | Not Null                                |
+| Updated At                 | Datetime  | Not Null                                |
 
 
 
