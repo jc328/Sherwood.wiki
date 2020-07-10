@@ -4,7 +4,7 @@
 
 ### Homepage
 
-> GET / - Renders the Homepage of Website
+> GET '/' - Renders the Homepage of Website
 
 ### Users
 
@@ -14,28 +14,28 @@
 
 > POST '/users/:id' - Adds a new user to the User database
 
-> GET /users/signup - Renders the Sign Up Form for New Users
+> GET '/users/signup' - Renders the Sign Up Form for New Users
 
 
 ### Stocks
 
 ***
 
-> GET /api/stocks - Returns all publicly traded stocks in the Stock database
+> GET '/api/stocks' - Returns all publicly traded stocks in the Stock database
 
-> GET /stocks/:id - Returns a specific stock consumer looked for in the Search bar
+> GET '/stocks/:id' - Returns a specific stock consumer looked for in the Search bar
 
 * User will purchase/sell shares of stock in the sidebar of this page
 
-> POST /stocks/:id/purchase
+> POST '/stocks/:id/purchase' - Posts the purchase of a stock to the database --Is transaction post even needed?
 
-> POST /stocks/:id/sell
+> POST '/stocks/:id/sell' - Posts the sell of a stock to the database -- Is transaction post even needed?
 
 * Need a post and edit route for purchasing/selling stock in the sidebar. A GET isn't needed due to this all happening in the sidebar of the '/stocks/' page
 
-> POST /api/stocks/add - Adds a new company to the Stock database 
+> POST '/api/stocks/add' - Adds a new company to the Stock database 
 
-> GET /stocks/:id/news - Returns the most recent news for the currently chosen company
+> GET '/stocks/:id/news' - Returns the most recent news for the currently chosen company
 
 ### Watch-List
 
@@ -61,13 +61,13 @@ _References the Stocks and Users databases_
 
 ***
 
-> POST /session - Login to Website Session Added to Session Database
+> POST '/session' - Login to Website Session Added to Session Database
 
-> DELETE /session - Logout of Website Session Removed from Session Database
+> DELETE '/session' - Logout of Website Session Removed from Session Database
 
-> GET /login - Renders the Login Page of the Website
+> GET '/login' - Renders the Login Page of the Website
 
-> POST /logout - Should redirect user back to the Login page (res.redirect('/login');
+> POST '/logout' - Should redirect user back to the Login page (res.redirect('/login');
 
 
 ### Transactions
